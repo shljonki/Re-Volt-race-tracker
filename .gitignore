@@ -6,3 +6,4 @@ Cargo.lock
 README.txt
 lumo_context/
 program_diagram.md
+wsl_to_net_connection.txt
